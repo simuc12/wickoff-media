@@ -1,0 +1,16 @@
+Pratimas. Vakar parodėme paklausos zoną BTC/USD H4 grafike. Štai situacija balandžio 29 d. vėlai vakare H1 grafike: D1 kryptis kylanti, kaina nusileido į zoną 74 800–75 050 (min 74 912) ir atšoko.
+
+Kuri H1 žvakė būtų įėjimo sąlyga pirkimui?
+A) H1 žvakė, užsidariusi virš 76 061 (paskutinė H1 viršūnė po dugno)
+B) H1 žvakė, užsidariusi virš 77 882 (viršūnė, nuo kurios prasidėjo kritimas)
+C) pirmoji žalia H1 žvakė zonoje
+
+Parašykite komentaruose A, B ar C.
+
+Atsakymas: A. Įėjimo sąlyga – CHoCH: H1 žvakės uždarymas už paskutinio priešingo swing taško, D1 krypties pusėn. Po dugno 74 912 paskutinė H1 viršūnė buvo 76 061. Variantas B per vėlus: iki 77 882 kaina jau būtų nuėjusi didelę dalį kelio, o stopas liktų toje pačioje vietoje. Variantas C – tik spalva, ne struktūra.
+
+Kaip baigėsi, parodysime šįvakar.
+
+Įėjimo sąlyga plačiau – Wick Off kurso 6 modulyje (Kelių intervalų analizė) · wickoff.lt
+
+#pratimas #technineanalize #choch #prekyba

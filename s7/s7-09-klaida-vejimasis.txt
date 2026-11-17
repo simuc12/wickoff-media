@@ -1,0 +1,18 @@
+Pažįstama situacija: įėjimo sąlygą pražiopsojai, o kaina jau lekia aukštyn. Atrodo, kad dar spėsi.
+
+Kodėl tai klaida, net kai kryptis teisinga? Stopas lieka toje pačioje vietoje, o tikslas priartėja.
+
+Šios savaitės BTC/USD pavyzdys:
+• sąlyga: įėjimas 76 230, stopas 74 700, 1R = 1 530;
+• gegužės 1 d. viena H1 žvakė (16:00–17:00 Lietuvos laiku) pakilo 834 ir užsidarė ties 78 721;
+• įšokus ten, stopas vis tiek turėtų būti žemiau zonos, 74 700. Rizika – 4 021, beveik 2,6 karto daugiau;
+• iki balandžio 27 d. viršūnės 79 490 likę tik 769, t. y. ~0,2R.
+
+Wick Off taisyklė (3 žingsnis – įėjimas):
+• įeini tik po sąlygos, ne po judesio;
+• jei sąlyga praleista, sandoris praleistas;
+• kito sandorio lauki kitoje zonoje, iš naujo per visus 5 klausimus.
+
+Įėjimas ir drausmė plačiau – Wick Off kurso 6 ir 9 moduliuose · wickoff.lt
+
+#fomo #disciplina #technineanalize #prekyba

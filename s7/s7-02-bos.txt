@@ -1,0 +1,16 @@
+BOS ir CHoCH atrodo panašiai: abu yra uždarymas už swing taško. Skiriasi tik tai, į kurią pusę.
+
+BOS (Break of Structure) – uždarymas už paskutinio swing taško krypties pusėn:
+• kylančioje kryptyje – uždarymas virš paskutinės viršūnės;
+• krentančioje kryptyje – uždarymas žemiau paskutinio dugno.
+
+Realus pavyzdys: BTC/USD D1 kryptis krentanti nuo spalio 8 d. Paskutinis dugnas – 76 173 (spalio 30 d.). Lapkričio 4 d. kaina nukrito iki 75 618, bet diena užsidarė ties 80 434. Tai tik šešėlis. Lapkričio 5 d. diena užsidarė ties 75 971, žemiau 76 173. Tai BOS: krentanti kryptis tęsiasi.
+
+Kam BOS reikalingas metode (1 žingsnis – kryptis):
+• patvirtina, kad kryptis vis dar ta pati;
+• po kiekvieno BOS atsinaujina lygis, kuris kryptį pakeistų;
+• BOS nėra įėjimo sąlyga. Įėjimo vis tiek lauki zonoje ir H1 grafike.
+
+Struktūra plačiau – Wick Off kurso 2 modulyje (Rinkos struktūra) · wickoff.lt
+
+#technineanalize #rinkosstruktura #bos #prekyba

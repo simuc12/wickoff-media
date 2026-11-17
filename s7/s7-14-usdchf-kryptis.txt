@@ -1,0 +1,17 @@
+Šią savaitę mokėmės skirti BOS nuo CHoCH BTC/USD grafike. Ta pati taisyklė veikia ir valiutose. Pavyzdys – USD/CHF (JAV doleris ir Šveicarijos frankas).
+
+Grafike – USD/CHF dienos kursai 2026 m. rugpjūtį–lapkritį:
+• nuo rugsėjo 3 d. dugno (0,8073) viršūnės kilo: 0,8245 → 0,8348 → 0,8385 (spalio 14 d.);
+• dugnai taip pat kilo: 0,8213 → 0,8293 → 0,8308 (spalio 9 d.). Kiekviena nauja viršūnė buvo BOS – kryptis tęsėsi;
+• spalio 15 d. kursas nukrito iki 0,8297, žemiau paskutinio dugno 0,8308. Tai CHoCH – kryptis pasikeitė į krentančią;
+• toliau dugnas 0,8228 (spalio 22 d.), žemesnė viršūnė 0,8301 (spalio 28 d.), o lapkričio 2 d. kursas nukrito žemiau 0,8228. Tai jau BOS krentančioje kryptyje.
+
+Įdomi detalė: kurso 7 modulio tyrime EUR/USD ir USD/CHF koreliacija per 2 metus buvo −0,84. Šios poros dažnai juda priešingai, todėl sandoriai jose vienu metu dažnai yra ta pati rizika.
+
+Išmok vieną metodą. Bet kuriai rinkai.
+
+Duomenys: JAV Federalinio rezervo dienos valiutų kursai (H.10). Grafikas rodo praeitį ir skirtas mokytis skaityti struktūrą, ne spėti, kas bus toliau.
+
+Kryptis ir struktūra plačiau – Wick Off kurso 2 modulyje · wickoff.lt
+
+#forex #usdchf #technineanalize #prekyba

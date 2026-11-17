@@ -1,0 +1,21 @@
+Trečias Wick Off metodo žingsnis: įėjimas. Ir ryto pratimo atsakymas.
+
+Tęsiame šios savaitės BTC/USD pavyzdį:
+1. Kryptis (D1): kylanti, paskutinis dugnas 73 753.
+2. Zona (H4): paklausos zona 74 800–75 050. Balandžio 29 d. kaina į ją grįžo (min 74 912).
+3. Įėjimas (H1): lauki, kol H1 struktūra pasisuks aukštyn.
+
+Po dugno 74 912 H1 grafike susiformavo viršūnė 76 061. Sąlyga – H1 žvakės uždarymas virš jos. Ji atsirado balandžio 30 d. naktį: H1 žvakė (03:00–04:00 Lietuvos laiku) užsidarė ties 76 230. Tai CHoCH, ir tai ryto pratimo atsakymas A.
+
+Kaip tai pritaikyti savo grafike:
+• skaičiuojasi H1 žvakės uždarymas, ne šešėlis;
+• sąlyga turi sutapti su D1 kryptimi;
+• kriptovaliutos prekiaujamos visą parą, todėl sąlyga gali atsirasti ir naktį. Jei jos nematai, sandorio nėra, ir tai normalu.
+
+Kitas žingsnis: kur šiame sandoryje eina stopas.
+
+Grafikas rodo praeitį ir skirtas mokytis skaityti struktūrą, ne spėti, kas bus toliau.
+
+Įėjimo sąlyga plačiau – Wick Off kurso 6 modulyje (Kelių intervalų analizė) · wickoff.lt
+
+#technineanalize #choch #btc #prekyba

@@ -1,0 +1,14 @@
+Šešėlis (angl. wick) – plona žvakės dalis virš ar žemiau kūno. Jis parodo, kur kaina buvo, bet kur neišsilaikė iki žvakės uždarymo.
+
+Pavyzdys: lapkričio 4 d. BTC/USD dienos žvakė nusileido iki 75 618, žemiau spalio 30 d. dugno 76 173. Bet diena užsidarė ties 80 434. Struktūra tądien nepasikeitė, nes žemiau dugno buvo tik šešėlis.
+
+Kaip šešėlį naudoti Wick Off metode:
+• 1 Kryptis ir 3 Įėjimas: skaičiuojasi tik uždarymas. Šešėlis už lygio dar nėra nei BOS, nei CHoCH;
+• 2 Zona: zoną brėži iki šešėlio, nes ten kaina tikrai buvo;
+• 4 Stop: stopą dedi už šešėlio su nedidele atsarga, o ne pačiame lygyje.
+
+Paprastas testas savo grafike: ar lygis pramuštas uždarymu, ar tik šešėliu?
+
+Žvakės ir struktūra plačiau – Wick Off kurso 1 ir 2 moduliuose · wickoff.lt
+
+#technineanalize #zvakes #prekyba #pradedantiesiems

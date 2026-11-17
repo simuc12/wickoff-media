@@ -1,0 +1,15 @@
+Dažna pradedančiųjų klaida: atsidarai H1 grafiką, matai kelias raudonas žvakes ir nusprendi, kad kryptis krentanti.
+
+Šios savaitės BTC/USD pavyzdys. Balandžio 29 d. H1 žvakė (16:00–17:00 Lietuvos laiku) užsidarė ties 76 766, žemiau H1 dugno 76 945. H1 grafike struktūra pasisuko žemyn. Žiūrint tik į jį, tai atrodė kaip pardavimo proga.
+
+Bet D1 kryptis tuo metu buvo kylanti (paskutinis dugnas 73 753 neperžengtas), o kaina artėjo prie H4 paklausos zonos 74 800–75 050.
+
+Wick Off taisyklė (1 žingsnis – kryptis):
+• kryptį nustatai D1 grafike, prieš žiūrėdamas į mažesnius intervalus;
+• H4 grafike ieškai zonos D1 krypties pusėje;
+• H1 grafike lauki įėjimo sąlygos, irgi D1 krypties pusėn;
+• H1 struktūra prieš D1 kryptį yra atsitraukimas, ne nauja kryptis.
+
+Kelių intervalų analizė plačiau – Wick Off kurso 6 modulyje · wickoff.lt
+
+#technineanalize #prekybosplanas #prekyba #pradedantiesiems

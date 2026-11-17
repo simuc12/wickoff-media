@@ -1,0 +1,17 @@
+Pratimas. Grafike – BTC/USD dienos žvakės nuo rugsėjo vidurio iki lapkričio 15 d.
+
+Taškuose A ir B dienos žvakė užsidarė žemiau paskutinio dugno:
+A) spalio 8 d. – uždarymas 81 676, žemiau 82 555 (rugsėjo 28 d. dugnas)
+B) lapkričio 5 d. – uždarymas 75 971, žemiau 76 173 (spalio 30 d. dugnas)
+
+Kuris iš jų yra CHoCH (kryptis keičiasi), o kuris BOS (kryptis tęsiasi)?
+
+Patarimas: pirmiausia nustatyk, kokia kryptis buvo PRIEŠ kiekvieną tašką.
+
+Parašykite komentaruose.
+
+Atsakymas: A – CHoCH, B – BOS. Iki spalio 8 d. kryptis buvo kylanti (rugsėjo 21 d. viršūnė 87 374, rugsėjo 28 d. dugnas 82 555), todėl uždarymas žemiau dugno ją pakeitė. Iki lapkričio 5 d. kryptis jau buvo krentanti, todėl uždarymas žemiau dugno ją tik patvirtino. Tas pats veiksmas, skirtinga reikšmė – viskas priklauso nuo krypties prieš jį.
+
+Struktūra plačiau – Wick Off kurso 2 modulyje (Rinkos struktūra) · wickoff.lt
+
+#pratimas #technineanalize #rinkosstruktura #btc

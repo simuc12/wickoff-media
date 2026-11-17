@@ -1,0 +1,18 @@
+Praėjusią savaitę visus 5 Wick Off metodo žingsnius rodėme pardavimo pusėje. Šią savaitę – tas pats metodas, tik pirkimo pusėje.
+
+Pradedame nuo pratimo „Kokia čia kryptis?“ grafiko: BTC/USD dienos žvakės 2026 m. balandį.
+
+Kaip nustatyti kylančią kryptį:
+1. Pasižymi swing taškus (bent po 2 žvakes kiekvienoje pusėje).
+2. Tikrini, ar viršūnės ir dugnai kyla. Dugnai: 65 696 → 70 526 → 73 309 → 73 753. Viršūnės: 76 120 → 78 384 → 79 500.
+3. Randi lygį, kuris kryptį pakeistų: paskutinis aukštesnis dugnas, 73 753 (balandžio 20 d.).
+
+Balandžio 29 d. kaina nukrito iki 74 912 ir diena užsidarė ties 75 745. Raudona diena, bet virš 73 753. Kryptis nepasikeitė.
+
+Kylančioje kryptyje metodas ieško tik pirkimo idėjų. Rytoj – antras žingsnis: kur jų laukti.
+
+Grafikas rodo praeitį ir skirtas mokytis skaityti struktūrą, ne spėti, kas bus toliau.
+
+Kryptis plačiau – Wick Off kurso 2 modulyje (Rinkos struktūra) · wickoff.lt
+
+#technineanalize #rinkosstruktura #btc #prekyba

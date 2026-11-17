@@ -1,0 +1,16 @@
+Antras Wick Off metodo žingsnis: zona. Vakar nustatėme, kad BTC/USD D1 kryptis kylanti. Dabar ieškome vietos, kur laukti pirkimo idėjos.
+
+Kaip pažymėti paklausos zoną:
+1. Randi stiprų judesį D1 kryptimi. Čia balandžio 21–22 d. kilimas nuo ~75 000 iki 79 500.
+2. Grįžti į vietą, iš kurios jis prasidėjo: paskutinė H4 žvakė prieš kilimą.
+3. Zoną brėži nuo kilimo pradžios iki apatinio šešėlio: 74 800–75 050.
+
+Toliau lauki. Kelias dienas kaina laikėsi aukščiau, žemiausiai nusileido iki 75 657 (balandžio 28 d.). Į zoną ji grįžo tik balandžio 29 d. vakare (min 74 912), ir H4 žvakė užsidarė virš jos.
+
+Svarbu: zona nėra pirkimo signalas. Tai vieta, kurioje lauki įėjimo sąlygos H1 grafike. Kurse zonos dar įvertinamos 0–8 taškais, kad būtų aišku, kurios vertos dėmesio.
+
+Grafikas rodo praeitį ir skirtas mokytis skaityti struktūrą, ne spėti, kas bus toliau.
+
+Zonos plačiau – Wick Off kurso 3 modulyje (Pasiūla ir paklausa) · wickoff.lt
+
+#technineanalize #zonos #btc #prekyba
