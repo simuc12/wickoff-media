@@ -1,0 +1,16 @@
+Dažna mintis: „Kaina nuo šios zonos atšoko jau du kartus, vadinasi, zona stipri.“
+
+Kodėl tai klaida? Zona veikia todėl, kad ten liko nepanaudotų pavedimų. Kiekvieną kartą kaina dalį jų „suvalgo“. Po kelių grįžimų jų lieka mažiau.
+
+Kurso 3 modulio tyrime (BTC/USD, 2025–2026 m.) zonos išsilaikė 55 % pirmo grįžimo metu, 49 % antro ir 45 % trečio. Skirtumas nedidelis, bet kryptis aiški: kuo daugiau grįžimų, tuo silpniau.
+
+Wick Off taisyklė (2 žingsnis – zona):
+• pirmenybė – pirmam grįžimui į naują zoną;
+• skaičiuoji, kiek kartų kaina jau buvo zonoje;
+• po kelių grįžimų zonos vertinimas mažėja, ir ji dažniau praleidžiama.
+
+Šios savaitės pavyzdys: BTC/USD pasiūlos zona 65 680–66 134. Lapkričio 15 d. buvo pirmas grįžimas – būtent tada metodas laukia įėjimo sąlygos.
+
+Zonos ir jų vertinimas plačiau – Wick Off kurso 3 modulyje · wickoff.lt
+
+#technineanalize #zonos #prekyba #pradedantiesiems

@@ -1,0 +1,17 @@
+Ne kiekviena zona verta dėmesio. Kad sprendimas nebūtų „iš akies“, Wick Off kurse zonos vertinamos taškais nuo 0 iki 8.
+
+Kaip tai veikia:
+• yra 4 kriterijai, kiekvienas vertinamas 0, 1 arba 2 taškais;
+• taškus susumuoji dar prieš laukdamas įėjimo sąlygos;
+• 7–8 taškai – zona kandidatė;
+• 5–6 taškai – tik su papildomu patvirtinimu;
+• 4 ir mažiau – zoną praleidi.
+
+Kam tai reikalinga metode (2 žingsnis – zona):
+• tas pats grafikas, tas pats atsakymas, kad ir kas jį vertintų;
+• mažiau sandorių iš silpnų vietų;
+• zonos taškus įrašai į prekybos žurnalą ir vėliau matai, kurios zonos tau iš tikrųjų veikė.
+
+Kriterijai ir jų pavyzdžiai – Wick Off kurso 3 modulyje (Pasiūla ir paklausa), o vertinimas įtrauktas į kurso Excel prekybos žurnalą · wickoff.lt
+
+#technineanalize #zonos #prekybosplanas #prekyba

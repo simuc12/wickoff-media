@@ -1,0 +1,20 @@
+Ketvirtas Wick Off metodo žingsnis: stopas. Tęsiame vakarykščio pavyzdį.
+
+Įėjimas: 64 411, po H1 CHoCH lapkričio 16 d.
+
+Kur idėja nebegalioja? Ji remiasi pasiūlos zona 65 680–66 134. Jei kaina pakiltų virš visos zonos ir jos šešėlio, zona nebeveiktų, o kartu ir idėja.
+
+Todėl stopas – virš zonos, su nedidele atsarga: 66 250. Jis virš ir grįžimo viršūnės 66 069.
+Atstumas iki stopo: 66 250 − 64 411 = 1 839. Tai 1R šiame sandoryje.
+
+Kaip tai pritaikyti savo grafike:
+• pardavimo pusėje stopas eina virš zonos, pirkimo – žemiau;
+• palik atsargą už šešėlio, o ne pačiame lygyje;
+• pozicijos dydį skaičiuok pagal šį atstumą, kad rizika liktų tokia, kokią nusprendei (pvz., 1 % sąskaitos);
+• jei stopas per toli tavo rizikai, sandorį praleidi, o ne stumi stopą arčiau.
+
+Rytoj – paskutinis žingsnis, tikslas. Ryto pratime pabandysite jį apskaičiuoti patys.
+
+Stopas ir pozicijos dydis plačiau – Wick Off kurso 7 modulyje (Rizikos valdymas) · wickoff.lt
+
+#rizikosvaldymas #stoploss #technineanalize #prekyba

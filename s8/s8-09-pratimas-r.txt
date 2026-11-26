@@ -1,0 +1,21 @@
+Pratimas. Skaičiuojame šios savaitės BTC/USD pardavimo pavyzdį.
+
+Įėjimas 64 411, stopas 66 250. Artimiausia vieta žemiau įėjimo, kur kaina jau buvo sustojusi, – H4 dugnas 61 947 (lapkričio 15 d.).
+
+Kiek R iki šios kliūties?
+A) ~0,7R
+B) ~1,3R
+C) ~2,0R
+
+Parašykite komentaruose A, B ar C.
+
+Kaip skaičiuoti:
+1. 1R = atstumas iki stopo: 66 250 − 64 411 = 1 839.
+2. Atstumas iki tikslo: 64 411 − 61 947 = 2 464.
+3. Padalini: 2 464 / 1 839.
+
+Atsakymas: B, ~1,3R. Ar tai pakanka, priklauso nuo tavo plano. Ką su tuo daro Wick Off metodas, parodysime šįvakar.
+
+Tikslas ir R plačiau – Wick Off kurso 7 modulyje (Rizikos valdymas) · wickoff.lt
+
+#pratimas #rizikosvaldymas #technineanalize #prekyba

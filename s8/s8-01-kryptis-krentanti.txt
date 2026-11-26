@@ -1,0 +1,17 @@
+Lapkritį BTC/USD smarkiai krito. Šią savaitę visus 5 Wick Off metodo žingsnius pritaikysime būtent šiam judesiui.
+
+Pirmas žingsnis: kryptis. Ją nustatai D1 grafike.
+
+Kaip atpažinti krentančią kryptį:
+1. Pasižymi swing taškus (bent po 2 žvakes kiekvienoje pusėje).
+2. Tikrini, ar viršūnės ir dugnai žemėja. Viršūnės (LH): 84 843 → 81 888 → 81 105. Dugnai (LL): 79 146 → 76 173 → 61 947 → 55 081.
+3. Tikrini uždarymus. Spalio 29 d. diena užsidarė ties 77 793 (žemiau 79 146), lapkričio 5 d. – ties 75 971 (žemiau 76 173), lapkričio 19 d. – ties 61 914 (žemiau 61 947). Kiekvienas toks uždarymas – BOS: kryptis tęsiasi.
+4. Randi lygį, kuris kryptį pakeistų. Lapkričio 22 d. duomenimis tai paskutinė žemesnė viršūnė, 81 105 (lapkričio 4 d.).
+
+Krentančioje kryptyje metodas ieško tik pardavimo idėjų. Rytoj – sąvoka, kuri padės rasti, kur jų laukti.
+
+Grafikas rodo praeitį ir skirtas mokytis skaityti struktūrą, ne spėti, kas bus toliau.
+
+Kryptis plačiau – Wick Off kurso 2 modulyje (Rinkos struktūra) · wickoff.lt
+
+#technineanalize #rinkosstruktura #btc #prekyba

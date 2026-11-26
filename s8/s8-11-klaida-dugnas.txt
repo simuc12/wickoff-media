@@ -1,0 +1,18 @@
+Po didelio kritimo kyla pagunda pirkti: „Juk tiek nukrito, toliau nebekris.“
+
+Šios savaitės BTC/USD pavyzdys:
+• nuo lapkričio 4 d. viršūnės 81 105 iki lapkričio 15 d. dugno 61 947 kaina nukrito ~24 %;
+• per mažiau nei pusę paros ji pakilo iki 66 069, ~6,7 %. Atrodė kaip dugnas;
+• bet D1 kryptis nepasikeitė: diena neužsidarė virš paskutinės žemesnės viršūnės 81 105;
+• lapkričio 19 d. diena užsidarė žemiau 61 947, o lapkričio 21 d. kaina nukrito iki 55 081.
+
+Kritimo dydis nieko nepasako apie kryptį. Rinka gali būti „per daug nukritusi“ dar ilgai.
+
+Wick Off taisyklė (1 žingsnis – kryptis):
+• kryptį vertini pagal struktūrą, ne pagal procentus;
+• krentanti kryptis keičiasi tik dienos uždarymu virš paskutinės žemesnės viršūnės (CHoCH);
+• kol to nėra, metodas pirkimo idėjų neieško.
+
+Struktūra plačiau – Wick Off kurso 2 modulyje (Rinkos struktūra), o pagundos ir drausmė – 9 modulyje · wickoff.lt
+
+#technineanalize #rinkosstruktura #disciplina #prekyba

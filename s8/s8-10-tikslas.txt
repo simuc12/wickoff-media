@@ -1,0 +1,19 @@
+Penktas Wick Off metodo žingsnis: tikslas. Ir ryto pratimo atsakymas.
+
+Įėjimas 64 411, stopas 66 250, 1R = 1 839.
+
+Pirmoji kliūtis žemiau įėjimo – H4 dugnas 61 947. Iki jo ~1,3R (ryto atsakymas B).
+2R tikslas būtų 64 411 − 2 × 1 839 = 60 733, t. y. jau už kliūties.
+
+Jei tavo plane minimalus santykis 1:2, sandoris praleidžiamas. Ne todėl, kad kryptis bloga, o todėl, kad iki 2R kelyje stovi kliūtis.
+
+O kas buvo toliau? Stopas nebuvo pasiektas, o lapkričio 19 d. vakare kaina nukrito žemiau 61 947, vėliau – iki 55 081. Ar praleisti buvo klaida? Ne. Metodas vertina sprendimą prieš sandorį, o ne vieną rezultatą po jo. Taisyklė, kurią keiti po kiekvieno rezultato, nustoja būti taisykle.
+
+Kaip tai pritaikyti savo grafike:
+• tikslą skaičiuoji iki pirmos kliūties, ne iki tos, kuri patinka;
+• santykį apskaičiuoji prieš įėjimą, ne po jo;
+• minimalų santykį įsirašai į planą vieną kartą ir jo laikaisi.
+
+Tikslas ir R plačiau – Wick Off kurso 7 modulyje (Rizikos valdymas) · wickoff.lt
+
+#technineanalize #prekybosplanas #rizikosvaldymas #prekyba

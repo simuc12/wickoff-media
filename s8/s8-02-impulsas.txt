@@ -1,0 +1,17 @@
+Grafike kaina juda dviem būdais: impulsais ir atsitraukimais.
+
+Impulsas – greitas, stiprus judesys viena kryptimi. Žvakės didelės, beveik be pertraukų.
+Atsitraukimas – lėtesnis judesys atgal po impulso. Žvakės mažesnės, kaina dažnai svyruoja.
+
+Realus pavyzdys: lapkričio 14 d. vakare BTC/USD per kelias valandas nukrito nuo ~65 700 iki 61 947 (lapkričio 15 d. naktį). Tai impulsas. Po jo kaina lėčiau kilo atgal – tai atsitraukimas.
+
+Kam tai reikalinga metode (2 žingsnis – zona):
+• zonos ieškai impulso pradžioje, ten, iš kur kaina staiga išėjo;
+• impulsas turi eiti D1 krypties pusėn (krentančioje – žemyn);
+• įėjimo lauki atsitraukimo metu, kai kaina grįžta į zoną.
+
+Ryt rytą – pratimas: pabandykite patys rasti, iš kurios žvakės prasidėjo šis impulsas.
+
+Impulsai ir zonos plačiau – Wick Off kurso 3 modulyje (Pasiūla ir paklausa) · wickoff.lt
+
+#technineanalize #zonos #prekyba #pradedantiesiems
