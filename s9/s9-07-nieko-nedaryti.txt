@@ -1,0 +1,20 @@
+BTC/USD nuo birželio 5 iki rugpjūčio 18 d. svyravo tarp 59 100 ir 67 253. Daugiau nei 10 savaičių be D1 krypties.
+
+Wick Off metodo atsakymas visą tą laiką buvo tas pats: nėra krypties, nėra sandorio. Tai irgi sprendimas.
+
+4 ženklai, kad rinka šoninė:
+1. Swing taškai be krypties. Viršūnės ir dugnai nei aiškiai kyla, nei aiškiai krenta.
+2. Uždarymai tarp ribų. D1 žvakės neužsidaro nei virš ruožo viršaus, nei žemiau dugno.
+3. Zonos abiejose pusėse. Grafike matai ir „gerą“ pirkimo, ir „gerą“ pardavimo zoną. Tai ženklas, kad pirmas klausimas neatsakytas.
+4. Tikslas atsiremia į ribą. Iki priešingos ruožo pusės dažnai netelpa 2R.
+
+Ką daryti vietoj sandorio:
+• pasižymėti ruožo ribas ir laukti D1 uždarymo už jų;
+• peržiūrėti žurnalą ir savaitės planą;
+• patikrinti kitą rinką, kurioje kryptis aiški.
+
+Grafikas rodo praeitį ir skirtas mokytis skaityti struktūrą, ne spėti, kas bus toliau.
+
+Kryptis ir struktūra plačiau: Wick Off kurso 2 modulyje (Rinkos struktūra) · wickoff.lt
+
+#technineanalize #rinkosstruktura #disciplina #prekyba

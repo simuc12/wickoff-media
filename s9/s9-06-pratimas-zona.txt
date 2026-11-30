@@ -1,0 +1,16 @@
+Pratimas. BTC/USD H4 grafikas, 2026 m. rugsėjo 1–8 d. D1 kryptis kylanti.
+
+Rugsėjo 3 d. per vieną H4 žvakę (15:00–19:00 Lietuvos laiku) kaina pakilo nuo 77 907 iki 81 334. Kur brėžtumėte paklausos zoną?
+A) 79 465–80 187, kur kaina stovėjo po kilimo
+B) 77 450–77 907, paskutinė žvakė prieš kilimą
+C) 76 229–76 683, rugsėjo 2 d. dugnai
+
+Parašykite komentaruose A, B ar C.
+
+Atsakymas: B. Zona brėžiama ten, kur prasidėjo impulsas: paskutinė H4 žvakė prieš kilimą (11:00–15:00 Lietuvos laiku), nuo jos apatinio šešėlio 77 450 iki impulso pradžios 77 907. A yra vieta po impulso, kur kaina tik ilsėjosi. C yra žemiau impulso pradžios, todėl zona būtų per toli ir stopas per didelis.
+
+Kas buvo toliau? Pirmas grįžimas atėjo rugsėjo 8 d. (H4 žvakė 15:00–19:00 Lietuvos laiku): min 77 603, uždarymas 78 885. Kitą dieną kaina pakilo iki 79 742, o rugsėjo 10 d. nukrito žemiau zonos (76 453). Zona yra vieta laukti įėjimo sąlygos H1 grafike. Pažado ji neduoda.
+
+Zonos plačiau: Wick Off kurso 3 modulyje (Pasiūla ir paklausa) · wickoff.lt
+
+#pratimas #zonos #technineanalize #btc

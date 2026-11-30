@@ -1,0 +1,23 @@
+Pirkti EUR/USD ir GBP/USD vienu metu: du sandoriai ar vienas dvigubas?
+
+Grafike abi poros nuo 2026 m. gegužės 20 d. iki lapkričio 20 d. (pradžia = 100):
+• EUR/USD per tą laiką −5,5 %, GBP/USD −2,5 %;
+• jų dienos pokyčių koreliacija 0,86;
+• per dvejus metus (2024-11-20–2026-11-20) ji buvo 0,81.
+
+Koreliacija 0,8 reiškia, kad dažniausiai abi poros tą pačią dieną juda ta pačia kryptimi. Per šiuos 6 mėnesius taip buvo 80 % dienų. Jei abiejose rizikuoji po 1 %, praktiškai statai beveik 2 % ant vienos idėjos: dolerio krypties.
+
+Tas pats galioja ir atvirkščiai. Kurso 7 modulio duomenimis EUR/USD ir USD/CHF koreliacija apie −0,84. EUR/USD pirkimas ir USD/CHF pardavimas yra beveik tas pats sandoris.
+
+Kaip tai pritaikyti:
+• prieš antrą sandorį patikrink, ar jis nėra tos pačios idėjos kopija;
+• koreliuotoms poroms bendra rizika ne didesnė nei vienam sandoriui;
+• jei abi poros rodo zoną, rinkis tą, kurios zonos įvertinimas 0–8 aukštesnis.
+
+Metodas tas pats bet kuriai rinkai. Rizikos žingsnyje žiūri į visas atidarytas pozicijas kartu.
+
+Duomenys: JAV Federalinio rezervo dienos valiutų kursai (H.10). Grafikas rodo praeitį ir skirtas mokytis skaityti struktūrą, ne spėti, kas bus toliau.
+
+Rizika ir koreliacijos plačiau: Wick Off kurso 7 modulyje (Rizikos valdymas) · wickoff.lt
+
+#forex #eurusd #gbpusd #rizikosvaldymas

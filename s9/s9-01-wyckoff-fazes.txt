@@ -1,0 +1,19 @@
+Birželio 5 d. BTC/USD nukrito iki 59 100. Kitas 10 savaičių kaina beveik stovėjo vietoje. Tada per tris dienas pakilo iki 79 461.
+
+Wyckoff metodas tokį ruožą vadina kaupimu ir skaido jį į 5 fazes. Štai jos ant šio grafiko:
+
+A. Kritimas sustoja. Birželio 5 d. dugnas 59 100, birželio 15 d. atšokimas iki 67 253. Šie du taškai tampa ruožo ribomis.
+B. Ruožas. Kaina svyruoja tarp ribų, viršūnės ir dugnai krypties nerodo.
+C. Spring. Birželio 30 d. diena užsidarė žemiau 59 100 (58 526). Liepos 1 d. kaina nukrito iki 57 735 ir tą pačią dieną užsidarė vėl ruože, ties 59 963.
+D. Dugnai aukštėja. Po spring kaina prie 59 100 nebegrįžo: žemiausias taškas iki proveržio buvo 61 246 (liepos 6 d.).
+E. Proveržis. Rugpjūčio 19 d. diena užsidarė ties 69 298, virš ruožo viršaus 67 253. Rugpjūčio 21 d. kaina pasiekė 79 461.
+
+Kaip tai pritaikyti: fazės padeda suprasti, kas vyksta ruože. Bet Wick Off metodas ruože vis tiek užduoda pirmą klausimą: kokia D1 kryptis? Kol kaina tarp ribų, atsakymas „nėra“, todėl sandorio irgi nėra.
+
+Šįvakar plačiau apie C fazę: kas yra spring ir ką apie jį rodo duomenys.
+
+Grafikas rodo praeitį ir skirtas mokytis skaityti struktūrą, ne spėti, kas bus toliau.
+
+Wyckoff metodas plačiau: Wick Off kurso 5 modulyje · wickoff.lt
+
+#wyckoff #technineanalize #btc #prekyba

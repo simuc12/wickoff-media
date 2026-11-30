@@ -1,0 +1,17 @@
+Pažįstama situacija: stopas suveikė, o po kelių minučių jau ieškomas naujas įėjimas. Dažnai su didesne pozicija, kad nuostolis „grįžtų“ greičiau.
+
+Tai keršto prekyba. Kodėl ji tokia pavojinga?
+
+Nuostolių serijos yra normali bet kokio metodo dalis. Kurso 9 modulio tyrime per 211 tikrų sandorių buvo 13 serijų po 5 ir daugiau nuostolių iš eilės, ilgiausia iš 9.
+
+Jei po kiekvieno nuostolio rizika auga, tokia serija sąskaitą paveikia kelis kartus stipriau. Kurso 9 modulio simuliacijoje (hipotetinė pavyzdinė sistema) 20 % ar didesnio nuosmukio tikimybė buvo 0,4 %, kai rizika pastovi, ir 92,3 %, kai po nuostolių rizika didinama.
+
+Wick Off taisyklė:
+• po nuostolio padarai pertrauką ir įrašai sandorį į žurnalą;
+• kitas sandoris tik tada, kai visi 5 klausimai (kryptis, zona, įėjimas, stop, tikslas) turi atsakymą „taip“;
+• rizika lieka ta pati, kaip parašyta plane (pvz., 1 % sąskaitos);
+• dienos nuostolių ribą nusistatai iš anksto ir jos laikaisi.
+
+Psichologija ir drausmė plačiau: Wick Off kurso 9 modulyje · wickoff.lt
+
+#disciplina #rizikosvaldymas #prekybospsichologija #prekyba

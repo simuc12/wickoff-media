@@ -1,0 +1,20 @@
+Per 10 savaičių ruože BTC/USD vis pakildavo iki 65 300–66 900 ir vėl nukrisdavo. Rugpjūčio 19 d. buvo kitaip.
+
+Tęsiame vakarykštį Wyckoff pavyzdį. E fazė, proveržis:
+• rugpjūčio 19 d. dienos žvakė užsidarė ties 69 298, virš ruožo viršaus 67 253;
+• tai pirmas uždarymas virš 67 253 nuo birželio 15 d.;
+• rugpjūčio 21 d. kaina pasiekė 79 461;
+• atsitraukimas rugpjūčio 23 d. sustojo ties 75 568, gerokai virš buvusio ruožo.
+
+Ką tai keičia metode? Pirmas klausimas („Kokia D1 kryptis?“) ruože turėjo atsakymą „nėra“. Po proveržio ir aukštesnio dugno virš ruožo atsakymas tampa „kylanti“. Toliau eini tais pačiais žingsniais: zona H4, įėjimas H1, stopas, tikslas.
+
+Kaip tai pritaikyti savo grafike:
+• lauk D1 uždarymo už ruožo ribos, šešėlis dar nieko nepatvirtina;
+• po proveržio žiūrėk, kur susidaro kitas dugnas: virš ruožo ar vėl jame;
+• įėjimo ieškok atsitraukime, ne didžiausioje proveržio žvakėje.
+
+Grafikas rodo praeitį ir skirtas mokytis skaityti struktūrą, ne spėti, kas bus toliau.
+
+Ruožai ir proveržiai plačiau: Wick Off kurso 5 modulyje (Wyckoff metodas) · wickoff.lt
+
+#wyckoff #rinkosstruktura #btc #technineanalize

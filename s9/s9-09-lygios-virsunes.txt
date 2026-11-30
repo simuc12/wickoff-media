@@ -1,0 +1,20 @@
+Balandžio 22 d. BTC/USD pasiekė 79 500. Balandžio 27 d. pasiekė 79 490. Skirtumas vos 10 dolerių.
+
+Tokios lygios viršūnės grafike matomos iš toli. Virš jų paprastai stovi pardavėjų stopai ir pirkimo pavedimai proveržiui. Tai likvidumas.
+
+Kas buvo toliau:
+• gegužės 4 d. kaina pramušė lygį (max 80 768);
+• gegužės 6 d. pakilo iki 82 833;
+• gegužės 7 d. nukrito iki 79 500, tiksliai iki buvusių viršūnių lygio.
+
+Kam tai reikalinga metode:
+• 5 žingsnyje (tikslas) lygios viršūnės dažnai būna pirmoji kliūtis arba tikslas. 7 savaitės pirkimo pavyzdyje 79 490 buvo tikslas apie 2,1R;
+• pramuštas lygis vėliau gali tapti vieta, kur kaina vėl sustoja.
+
+Bet atsargiai: kurso 4 modulio tyrime lygūs maksimumai ir minimumai „magnetais“ nepasirodė. Labiausiai lėmė atstumas iki jų. Todėl lygias viršūnes naudok kaip orientyrą planui, o kryptį vis tiek tikrink D1 grafike.
+
+Grafikas rodo praeitį ir skirtas mokytis skaityti struktūrą, ne spėti, kas bus toliau.
+
+Likvidumas plačiau: Wick Off kurso 4 modulyje · wickoff.lt
+
+#likvidumas #technineanalize #btc #prekyba

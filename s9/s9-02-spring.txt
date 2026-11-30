@@ -1,0 +1,19 @@
+Kaina pramuša ruožo dugną. Grafike atrodo kaip naujas kritimas. Po dienos ji vėl ruože. Kas tai buvo?
+
+Wyckoff tai vadina spring. Ryto pavyzdys: BTC/USD ruožas 59 100–67 253.
+• Birželio 30 d. diena užsidarė žemiau dugno, ties 58 526.
+• Liepos 1 d. kaina nukrito iki 57 735 ir užsidarė ruože, ties 59 963.
+• Liepos 4 d. kaina jau buvo ruožo viduryje (max 63 455; vidurys apie 63 180).
+
+Kodėl taip nutinka? Po ruožo dugnu paprastai stovi pirkėjų stopai. Trumpas pramušimas juos įvykdo, o kai parduoti norinčių nebelieka, kaina grįžta atgal.
+
+Ką rodo duomenys. Kurso 5 modulio tyrime (BTC/USD) po spring kaina grįžo į ruožo vidurį 42 % atvejų, be spring 16 %. Tačiau sandoriai vien pagal spring vidutiniškai davė apie 0R.
+
+Kaip tai naudoti metode:
+• spring yra kontekstas, atskiro sandorio jis nesukuria;
+• po spring vis tiek lauki, kol D1 struktūra pasakys kryptį;
+• jei kryptis atsiranda, toliau eini įprastais žingsniais: zona, įėjimas, stopas, tikslas.
+
+Spring ir kitos Wyckoff fazės plačiau: Wick Off kurso 5 modulyje · wickoff.lt
+
+#wyckoff #technineanalize #likvidumas #pradedantiesiems

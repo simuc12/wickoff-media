@@ -1,0 +1,19 @@
+Prieš savaitę rodėme USD/JPY: beveik 7 savaitės ruože 156,87–158,92 ir lapkričio 12 d. uždarymas 159,60, virš ruožo. Kas buvo toliau?
+
+JAV FED duomenimis iki lapkričio 20 d.:
+• iki lapkričio 19 d. kursas laikėsi virš ruožo, aukščiausiai 159,93 (lapkričio 13 d.);
+• lapkričio 20 d. kursas nukrito iki 158,76, vėl į ruožą.
+
+Wyckoff turi tam pavadinimą: upthrust. Tai spring atvirkščiai: trumpas išėjimas virš ruožo, po kurio kaina grįžta atgal. Ar čia upthrust, parodys tolesni uždarymai.
+
+Wick Off metodui svarbiausia kita: kylanti D1 kryptis nesusiformavo. Po proveržio lauki aukštesnio dugno virš buvusio ruožo, kaip BTC/USD rugpjūtį (atsitraukimas sustojo ties 75 568, toli virš 67 253). Čia kursas grįžo į ruožą, todėl pirmas klausimas vėl turi atsakymą „nėra krypties“.
+
+Ta pati taisyklė BTC ir valiutų porai: vienas uždarymas už ruožo yra tik pradžia. Kryptį patvirtina tai, kas vyksta po jo.
+
+Išmok vieną metodą. Bet kuriai rinkai.
+
+Duomenys: JAV Federalinio rezervo dienos valiutų kursai (H.10). Grafikas rodo praeitį ir skirtas mokytis skaityti struktūrą, ne spėti, kas bus toliau.
+
+Wyckoff ir ruožai plačiau: Wick Off kurso 5 modulyje · wickoff.lt
+
+#forex #usdjpy #wyckoff #technineanalize

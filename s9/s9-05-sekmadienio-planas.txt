@@ -1,0 +1,16 @@
+Kada lengviausia nuspręsti, kur ieškosi sandorio? Kai grafikas stovi vietoje ir niekas neskubina.
+
+Savaitės planas per 20 minučių:
+
+1. D1 kryptis (5 min). Kiekvienai rinkai, kurią seki: kryptis kylanti, krentanti ar jos nėra. Šalia užsirašai lygį, kuris ją pakeistų (paskutinę žemesnę viršūnę arba aukštesnį dugną).
+2. H4 zonos (5 min). Tik D1 krypties pusėje. Kiekvieną zoną įvertini 0–8 taškais. Silpnas iškart išbrauki.
+3. Pirmoji kliūtis (5 min). Nuo kiekvienos zonos pažiūri, kur kaina sustotų pirmiausia. Jei iki jos mažiau nei 2R, zonos į planą nededi.
+4. Žurnalas (5 min). Peržiūri praėjusios savaitės sandorius ir praleistas idėjas: ar sprendimai atitiko planą?
+
+Rezultatas yra trumpas lapelis: 2–3 rinkos, kryptis, zona, lygis. Savaitės metu belieka tikrinti, ar kaina atėjo į zoną, ir laukti įėjimo sąlygos H1 grafike.
+
+Pabandyk šįvakar su viena rinka.
+
+Analizė iš viršaus žemyn plačiau: Wick Off kurso 6 modulyje, o planas ir žurnalas 8 modulyje · wickoff.lt
+
+#prekybosplanas #technineanalize #prekyboszurnalas #pradedantiesiems

@@ -1,0 +1,20 @@
+Po trijų praleistų judesių mintis kyla savaime: gal 2R reikalavimas per griežtas? Gal užtektų 1R?
+
+Pažiūrėkime, ką rodo didesnė imtis. Kurso 7 modulio tyrime (211 BTC/USD sandorių H4 kryptimi, istoriniai duomenys) vidutinis rezultatas vienam sandoriui buvo:
+• tikslas 1R: −0,09R;
+• tikslas 2R: +0,04R;
+• tikslas 3R: +0,12R.
+
+Ir net čia visi skirtumai paklaidos ribose. Jei 211 sandorių neduoda tvirto atsakymo, trys praleisti judesiai jo neduos tikrai.
+
+Kas nutinka, kai taisyklė keičiama po kiekvieno rezultato: po nuostolio ji griežtinama, po praleisto judesio švelninama. Žurnale nebelieka vienos sistemos, kurią galėtum įvertinti.
+
+Wick Off taisyklė:
+• taisyklės peržiūra vyksta pagal grafiką, pvz., kas 50–100 sandorių žurnale;
+• peržiūri visus sandorius kartu, ne paskutinį;
+• keiti vieną dalyką ir užsirašai, ką ir kodėl;
+• tarp peržiūrų laikaisi to paties plano.
+
+Planas ir žurnalas plačiau: Wick Off kurso 8 modulyje, tyrimai su R 7 modulyje · wickoff.lt
+
+#prekybosplanas #prekyboszurnalas #disciplina #prekyba

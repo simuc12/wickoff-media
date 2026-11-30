@@ -1,0 +1,16 @@
+Kiek pirkti ar parduoti? Atsakymas užtrunka apie 30 sekundžių, jei prieš tai žinai du skaičius.
+
+3 žingsniai su skaičiuotuvu:
+1. Rizika pinigais. Sąskaita × rizika procentais. Pvz., 1 000 USD × 1 % = 10 USD.
+2. Atstumas iki stopo. Įėjimas minus stopas. 8 savaitės BTC/USD pavyzdyje: 66 250 − 64 411 = 1 839 USD.
+3. Dydis. Rizika / atstumas: 10 / 1 839 = 0,0054 BTC (apvalini žemyn).
+
+Patikra: jei stopas suveiktų, 0,0054 × 1 839 ≈ 9,93 USD. Tiek, kiek planavai.
+
+Svarbiausia tvarka: pirmiausia stopas pagal struktūrą, tik tada dydis. Jei stopas toli, pozicija tiesiog mažesnė. Stopo arčiau dėl to nestumi.
+
+Kurso Excel prekybos žurnale ši skaičiuoklė jau įdėta: įrašai sąskaitą, riziką, įėjimą ir stopą.
+
+Stopas ir pozicijos dydis plačiau: Wick Off kurso 7 modulyje (Rizikos valdymas) · wickoff.lt
+
+#rizikosvaldymas #pozicijosdydis #technineanalize #prekyba
